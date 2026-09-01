@@ -3,222 +3,214 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nexora Home — Smart Finds for Everyday Life</title>
+<title>NexoraHome — Smart Finds for Everyday Life</title>
+<meta name="description" content="NexoraHome — useful products for your home, car and pets.">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
   font-family:Arial,Helvetica,sans-serif;
-  background:#f6f8fb;
-  color:#172033;
-  line-height:1.5
+  color:#111827;
+  background:#f7f8fc;
+  line-height:1.6
 }
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+
 header{
   position:sticky;
   top:0;
   z-index:20;
   background:#fff;
-  border-bottom:1px solid #e5e8ee
+  border-bottom:1px solid #eee;
 }
 .nav{
-  max-width:1150px;
-  margin:auto;
-  padding:16px 20px;
+  height:72px;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:20px
 }
 .logo{
   font-size:24px;
-  font-weight:800;
-  color:#111827;
-  text-decoration:none
+  font-weight:900;
 }
-.logo span{color:#6d35e8}
-nav a{
-  text-decoration:none;
-  color:#374151;
-  margin-left:20px;
-  font-weight:600
-}
+.logo span{color:#7138df}
+nav{display:flex;gap:28px;font-weight:700}
 .cartBtn{
   border:0;
-  background:#6d35e8;
-  color:#fff;
-  padding:11px 17px;
+  background:#7138df;
+  color:white;
+  padding:12px 18px;
   border-radius:12px;
-  font-weight:700;
-  cursor:pointer
+  font-weight:800;
+  cursor:pointer;
 }
+
 .hero{
-  max-width:1150px;
-  margin:30px auto;
-  padding:55px 35px;
+  margin-top:24px;
+  padding:65px 35px;
   border-radius:28px;
-  background:linear-gradient(135deg,#efe7ff,#eef8ff);
+  background:linear-gradient(135deg,#eee7ff,#eef8ff);
   display:grid;
   grid-template-columns:1.2fr .8fr;
   gap:30px;
-  align-items:center
+  align-items:center;
 }
 .hero h1{
-  font-size:48px;
+  font-size:58px;
   line-height:1.05;
-  margin-bottom:18px
+  margin-bottom:22px;
 }
 .hero p{
-  font-size:18px;
-  color:#5c6678;
-  margin-bottom:25px
+  font-size:22px;
+  color:#667085;
+  max-width:650px;
+  margin-bottom:28px;
 }
-.heroBtn{
+.shopBtn{
   display:inline-block;
   background:#111827;
-  color:white;
-  text-decoration:none;
+  color:#fff;
   padding:14px 22px;
-  border-radius:13px;
-  font-weight:700
+  border-radius:12px;
+  font-weight:800;
 }
 .heroArt{
-  min-height:250px;
-  border-radius:25px;
-  background:linear-gradient(145deg,#fff,#ddd2ff);
+  height:290px;
+  border-radius:28px;
+  background:#fff;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:100px
+  font-size:95px;
 }
-.wrap{
-  max-width:1150px;
-  margin:0 auto;
-  padding:0 20px 45px
-}
-.sectionHead{
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  margin:30px 0 20px
-}
-.sectionHead h2{font-size:30px}
-.sectionHead p{color:#687386}
-.grid{
+
+section{padding:55px 0}
+.sectionHead{margin-bottom:25px}
+.sectionHead h2{font-size:32px}
+.sectionHead p{color:#667085}
+
+.products{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:20px
+  gap:18px;
 }
 .card{
   background:#fff;
-  border:1px solid #e7eaf0;
-  border-radius:20px;
+  border:1px solid #eee;
+  border-radius:18px;
   overflow:hidden;
-  box-shadow:0 7px 25px rgba(20,30,50,.06)
+  box-shadow:0 8px 25px rgba(17,24,39,.06);
 }
 .pic{
   height:190px;
   display:flex;
   align-items:center;
   justify-content:center;
+  background:#f1f3f8;
   font-size:75px;
-  background:#f1f3f8
 }
-.info{padding:17px}
+.cardBody{padding:18px}
 .tag{
-  font-size:12px;
-  color:#6d35e8;
-  font-weight:800;
-  text-transform:uppercase
+  color:#7138df;
+  font-size:13px;
+  font-weight:900;
+  text-transform:uppercase;
 }
-.name{
-  font-size:18px;
-  font-weight:800;
-  margin:7px 0
+.card h3{
+  font-size:22px;
+  margin:6px 0;
 }
-.desc{
-  font-size:14px;
-  color:#687386;
-  min-height:42px
+.card p{
+  color:#667085;
+  min-height:70px;
 }
-.row{
+.bottom{
   display:flex;
-  justify-content:space-between;
   align-items:center;
-  margin-top:15px
+  justify-content:space-between;
+  margin-top:15px;
 }
 .price{
   font-size:20px;
-  font-weight:800
+  font-weight:900;
 }
 .add{
   border:0;
-  background:#6d35e8;
+  background:#7138df;
   color:#fff;
   padding:9px 13px;
-  border-radius:10px;
-  font-weight:700;
-  cursor:pointer
+  border-radius:9px;
+  font-weight:800;
+  cursor:pointer;
 }
-.about{
-  margin-top:20px;
+
+.aboutBox{
+  background:#111827;
+  color:white;
+  border-radius:24px;
+  padding:38px;
+}
+.aboutBox p{color:#d0d5dd;margin-top:10px}
+
+footer{
   background:#111827;
   color:#fff;
-  border-radius:22px;
-  padding:30px
+  padding:35px 0;
+  margin-top:20px;
 }
-.about p{color:#cbd2df;margin-top:8px}
-footer{
-  text-align:center;
-  padding:30px 20px;
-  color:#6b7280
-}
-.drawer{
+footer small{color:#98a2b3}
+
+/* CART */
+.overlay{
   display:none;
   position:fixed;
   inset:0;
   background:rgba(0,0,0,.55);
-  z-index:50
+  z-index:50;
 }
-.panel{
+.drawer{
   position:absolute;
   right:0;
   top:0;
   height:100%;
-  width:min(430px,94%);
+  width:min(430px,92%);
   background:#fff;
-  padding:25px;
-  overflow:auto
+  padding:24px;
+  overflow:auto;
 }
-.panelHead{
+.drawerHead{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  margin-bottom:20px
+  margin-bottom:20px;
 }
 .close{
   border:0;
   background:#eee;
-  border-radius:10px;
-  padding:8px 12px;
-  cursor:pointer
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  cursor:pointer;
 }
-.item{
+.cartItem{
   display:flex;
   justify-content:space-between;
   gap:10px;
+  padding:15px 0;
   border-bottom:1px solid #eee;
-  padding:15px 0
 }
 .qty button{
   border:1px solid #ddd;
   background:#fff;
-  padding:3px 8px;
-  cursor:pointer
+  width:28px;
+  height:28px;
+  cursor:pointer;
 }
 .total{
-  font-size:23px;
-  font-weight:800;
-  margin:25px 0
+  font-size:24px;
+  font-weight:900;
+  margin:25px 0;
 }
 .checkout{
   width:100%;
@@ -227,21 +219,22 @@ footer{
   color:#fff;
   padding:15px;
   border-radius:12px;
-  font-weight:800;
-  cursor:pointer
+  font-weight:900;
+  cursor:pointer;
 }
-.empty{color:#777;padding:20px 0}
+.empty{color:#667085}
+
+/* MOBILE */
 @media(max-width:850px){
-  .grid{grid-template-columns:repeat(2,1fr)}
   .hero{grid-template-columns:1fr}
-  .hero h1{font-size:38px}
-  nav{display:none}
+  .hero h1{font-size:43px}
+  .products{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:520px){
-  .grid{grid-template-columns:1fr}
-  .hero{margin:15px 10px;padding:35px 22px}
-  .wrap{padding-left:12px;padding-right:12px}
-  .hero h1{font-size:34px}
+  nav{display:none}
+  .products{grid-template-columns:1fr}
+  .hero{padding:38px 22px}
+  .heroArt{height:210px}
 }
 </style>
 </head>
@@ -249,7 +242,7 @@ footer{
 <body>
 
 <header>
-  <div class="nav">
+  <div class="wrap nav">
     <a class="logo" href="#">Nexora<span>Home</span></a>
 
     <nav>
@@ -263,6 +256,8 @@ footer{
   </div>
 </header>
 
+<main class="wrap">
+
 <section class="hero">
   <div>
     <h1>Smart Finds.<br>Better Everyday.</h1>
@@ -270,94 +265,98 @@ footer{
       Discover useful products for your home, car and pets —
       selected to make everyday life easier.
     </p>
-    <a class="heroBtn" href="#shop">Shop Now →</a>
+    <a href="#shop" class="shopBtn">Shop Now →</a>
   </div>
 
   <div class="heroArt">🛍️</div>
 </section>
 
-<main class="wrap" id="shop">
-
+<section id="shop">
   <div class="sectionHead">
-    <div>
-      <h2>Featured Products</h2>
-      <p>Useful finds for everyday life</p>
-    </div>
+    <h2>Featured Products</h2>
+    <p>Useful finds for everyday life</p>
   </div>
 
-  <section class="grid">
+  <div class="products">
 
     <article class="card">
       <div class="pic">🐾</div>
-      <div class="info">
-        <div class="tag">Pet Care</div>
-        <div class="name">Reusable Pet Hair Remover</div>
-        <div class="desc">Quickly remove pet hair from sofas, clothes and carpets.</div>
-        <div class="row">
-          <span class="price">₹999</span>
-          <button class="add" onclick="add('Reusable Pet Hair Remover',999)">Add</button>
+      <div class="cardBody">
+        <span class="tag">Pet Care</span>
+        <h3>Reusable Pet Hair Remover</h3>
+        <p>Quickly remove pet hair from sofas, clothes and carpets.</p>
+        <div class="bottom">
+          <span class="price">$19.99</span>
+          <button class="add" onclick="addItem('Reusable Pet Hair Remover',19.99)">Add</button>
         </div>
       </div>
     </article>
 
     <article class="card">
       <div class="pic">🚗</div>
-      <div class="info">
-        <div class="tag">Car</div>
-        <div class="name">Wireless Car Vacuum</div>
-        <div class="desc">Compact cleaning tool for your car interior.</div>
-        <div class="row">
-          <span class="price">₹1,499</span>
-          <button class="add" onclick="add('Wireless Car Vacuum',1499)">Add</button>
+      <div class="cardBody">
+        <span class="tag">Car</span>
+        <h3>Wireless Car Vacuum</h3>
+        <p>Compact cleaning tool for keeping your car interior clean.</p>
+        <div class="bottom">
+          <span class="price">$29.99</span>
+          <button class="add" onclick="addItem('Wireless Car Vacuum',29.99)">Add</button>
         </div>
       </div>
     </article>
 
     <article class="card">
       <div class="pic">🧽</div>
-      <div class="info">
-        <div class="tag">Cleaning</div>
-        <div class="name">Rechargeable Scrubber</div>
-        <div class="desc">Convenient cleaning helper for difficult surfaces.</div>
-        <div class="row">
-          <span class="price">₹1,299</span>
-          <button class="add" onclick="add('Rechargeable Scrubber',1299)">Add</button>
+      <div class="cardBody">
+        <span class="tag">Cleaning</span>
+        <h3>Rechargeable Scrubber</h3>
+        <p>Convenient cleaning helper for difficult surfaces.</p>
+        <div class="bottom">
+          <span class="price">$24.99</span>
+          <button class="add" onclick="addItem('Rechargeable Scrubber',24.99)">Add</button>
         </div>
       </div>
     </article>
 
     <article class="card">
       <div class="pic">🪥</div>
-      <div class="info">
-        <div class="tag">Home</div>
-        <div class="name">Multi-Purpose Cleaning Brush</div>
-        <div class="desc">A handy brush for everyday household cleaning.</div>
-        <div class="row">
-          <span class="price">₹699</span>
-          <button class="add" onclick="add('Multi-Purpose Cleaning Brush',699)">Add</button>
+      <div class="cardBody">
+        <span class="tag">Home</span>
+        <h3>Multi-Purpose Cleaning Brush</h3>
+        <p>A handy brush for everyday household cleaning.</p>
+        <div class="bottom">
+          <span class="price">$14.99</span>
+          <button class="add" onclick="addItem('Multi-Purpose Cleaning Brush',14.99)">Add</button>
         </div>
       </div>
     </article>
 
-  </section>
+  </div>
+</section>
 
-  <section class="about" id="about">
+<section id="about">
+  <div class="aboutBox">
     <h2>Why NexoraHome?</h2>
     <p>
       We focus on practical products that solve small everyday problems.
       Simple shopping, useful products and a clean experience.
     </p>
-  </section>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  © 2026 NexoraHome · Smart finds for everyday life
+  <div class="wrap">
+    <div class="logo">Nexora<span>Home</span></div>
+    <small>© 2026 NexoraHome · Smart finds for everyday life.</small>
+  </div>
 </footer>
 
-<div class="drawer" id="drawer" onclick="closeOutside(event)">
-  <div class="panel">
-    <div class="panelHead">
+<!-- CART -->
+<div class="overlay" id="overlay" onclick="closeOutside(event)">
+  <div class="drawer">
+    <div class="drawerHead">
       <h2>Your Cart</h2>
       <button class="close" onclick="closeCart()">✕</button>
     </div>
@@ -365,7 +364,7 @@ footer{
     <div id="items"></div>
 
     <div class="total">
-      Total: ₹<span id="total">0</span>
+      Total: $<span id="total">0.00</span>
     </div>
 
     <button class="checkout" onclick="checkout()">
@@ -377,7 +376,7 @@ footer{
 <script>
 let cart=[];
 
-function add(name,price){
+function addItem(name,price){
   const found=cart.find(x=>x.name===name);
 
   if(found){
@@ -390,75 +389,74 @@ function add(name,price){
   openCart();
 }
 
-function change(i,value){
-  cart[i].qty+=value;
+function changeQty(index,amount){
+  cart[index].qty+=amount;
 
-  if(cart[i].qty<=0){
-    cart.splice(i,1);
+  if(cart[index].qty<=0){
+    cart.splice(index,1);
   }
 
   render();
 }
 
 function render(){
-  const items=document.getElementById("items");
-  const count=document.getElementById("count");
-  const total=document.getElementById("total");
-
-  let totalItems=0;
-  let totalPrice=0;
+  let html="";
+  let total=0;
+  let count=0;
 
   if(cart.length===0){
-    items.innerHTML='<div class="empty">Your cart is empty.</div>';
-  }else{
-    items.innerHTML=cart.map((x,i)=>{
-      totalItems+=x.qty;
-      totalPrice+=x.price*x.qty;
-
-      return `
-      <div class="item">
-        <div>
-          <strong>${x.name}</strong>
-          <div>₹${x.price} × ${x.qty}</div>
-        </div>
-        <div class="qty">
-          <button onclick="change(${i},-1)">−</button>
-          <button onclick="change(${i},1)">+</button>
-        </div>
-      </div>`;
-    }).join("");
+    html='<p class="empty">Your cart is empty.</p>';
   }
 
-  count.textContent=totalItems;
-  total.textContent=totalPrice.toLocaleString("en-IN");
+  cart.forEach((item,index)=>{
+    total+=item.price*item.qty;
+    count+=item.qty;
+
+    html+=`
+      <div class="cartItem">
+        <div>
+          <strong>${item.name}</strong>
+          <div>$${item.price.toFixed(2)} × ${item.qty}</div>
+        </div>
+
+        <div class="qty">
+          <button onclick="changeQty(${index},-1)">−</button>
+          <button onclick="changeQty(${index},1)">+</button>
+        </div>
+      </div>
+    `;
+  });
+
+  document.getElementById("items").innerHTML=html;
+  document.getElementById("total").textContent=total.toFixed(2);
+  document.getElementById("count").textContent=count;
 }
 
 function openCart(){
-  document.getElementById("drawer").style.display="block";
+  document.getElementById("overlay").style.display="block";
 }
 
 function closeCart(){
-  document.getElementById("drawer").style.display="none";
+  document.getElementById("overlay").style.display="none";
 }
 
-function closeOutside(e){
-  if(e.target.id==="drawer") closeCart();
+function closeOutside(event){
+  if(event.target.id==="overlay"){
+    closeCart();
+  }
 }
 
 function checkout(){
   if(cart.length===0){
-    alert("Please add a product to your cart first.");
+    alert("Your cart is empty.");
     return;
   }
 
-  alert(
-    "Checkout is ready for payment-gateway integration. " +
-    "We will connect Cashfree after your merchant account is approved."
-  );
+  alert("Checkout will be connected after the payment system is configured.");
 }
 
 render();
 </script>
 
 </body>
-  </html>
+</html>
